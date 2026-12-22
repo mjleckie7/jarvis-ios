@@ -1,0 +1,19 @@
+﻿{
+  "expo": {
+    "name": "J.A.R.V.I.S.",
+    "slug": "jarvis-home",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.leckie.jarvis",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "J.A.R.V.I.S. connects directly to your local home server on Wi-Fi.",
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true
+        }
+      }
+    }
+  }
+}
